@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "EVE SDE updater",
+    "description": "Checks the local CCP SDE snapshot against EVE Ref and the official CCP build, proofreads the archive's integrity and cross-references, and stores imported external audits."
+  }
+}

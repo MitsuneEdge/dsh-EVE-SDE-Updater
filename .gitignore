@@ -1,0 +1,12 @@
+# Runtime state: unpack cache, baselines, types snapshots, reports.
+state/
+
+# The SDE snapshot itself (archive + meta.json). It is downloaded by the
+# plugin into sde/ and must never be committed.
+sde/
+
+# Local scratch files and local-only notes (never part of the repository).
+_temp/
+_local/
+node_modules/
+*.log

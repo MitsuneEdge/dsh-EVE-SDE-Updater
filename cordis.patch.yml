@@ -1,0 +1,26 @@
+# dsh-EVE-SDE-Updater — bundle patch
+#
+# Inserts the Host row that owns the SDE snapshot check, the proofreading
+# pipeline, the `eve_sde` agent tool and the `/eve-sde/api` route the Web
+# panel reads. The Client half (left-sidebar panel) comes from `dsh.client`
+# in package.json.
+#
+# Install as a local bundle (plugin_manager `install_bundle`).
+- insert:
+    - id: eve-sde-updater
+      name: dsh-eve-sde-updater
+      config:
+        # sdeDir and stateDir default to <package directory>/sde and
+        # <package directory>/state; set them only to relocate the data.
+        archiveName: reference-data-latest.tar.xz
+        keepExtracted: true
+        deepChecks: false
+        reportsKeep: 20
+        # Optional: project artifacts to track for freshness.
+        # projects:
+        #   - id: example
+        #     name: Example project
+        #     root: 'C:\path\to\project'
+        #     externalSde: reference/sde
+        #     artifacts:
+        #       - data/example.json.gz

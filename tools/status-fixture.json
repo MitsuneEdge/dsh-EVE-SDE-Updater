@@ -1,0 +1,485 @@
+{
+    "plugin":  {
+                   "name":  "dsh-eve-sde-updater",
+                   "version":  "0.1.0",
+                   "apiPath":  "/eve-sde/api",
+                   "requiredMembers":  22,
+                   "keepExtracted":  true,
+                   "deepChecks":  false
+               },
+    "local":  {
+                  "sdeDir":  "C:\\path\\to\\dsh-EVE-SDE-Updater\\sde",
+                  "archiveName":  "reference-data-latest.tar.xz",
+                  "archivePath":  "C:\\path\\to\\dsh-EVE-SDE-Updater\\sde\\reference-data-latest.tar.xz",
+                  "archiveExists":  true,
+                  "size":  56743676,
+                  "mtime":  "2026-11-10T13:30:24.745Z",
+                  "mtimeMs":  1794317424744.5996,
+                  "meta":  {
+                               "source":  "adopted:C:\\path\\to\\sample-project\\reference\\sde\\reference-data-latest.tar.xz",
+                               "archive":  "reference-data-latest.tar.xz",
+                               "etag":  "d76190a03eeee54244fe432aba6501c4",
+                               "last_modified":  "2026-11-10T13:30:24Z",
+                               "size":  56743676,
+                               "sha256":  "993dc9daadd5bf632f55c0f13fcc68fe12254817c50798fc9f1a9ed4f3ae3b7b",
+                               "fetched_at":  "2026-11-10T13:43:46Z",
+                               "sde_build":  3682781,
+                               "sde_release":  "2026-11-10T12:19:55Z",
+                               "build_time":  "2026-11-10T13:10:04Z"
+                           },
+                  "cacheKey":  "993dc9daadd5bf63",
+                  "cache":  {
+                                "key":  "993dc9daadd5bf63",
+                                "build":  3682781,
+                                "release":  "2026-11-10T12:19:55Z",
+                                "archiveSize":  56743676,
+                                "archiveSha256":  "993dc9daadd5bf632f55c0f13fcc68fe12254817c50798fc9f1a9ed4f3ae3b7b",
+                                "extractedAt":  "2026-11-10T13:50:13.711Z",
+                                "members":  [
+                                                "agent_types.json",
+                                                "asteroid_belts.json",
+                                                "blueprints.json",
+                                                "categories.json",
+                                                "constellations.json",
+                                                "dogma_attributes.json",
+                                                "dogma_effects.json",
+                                                "groups.json",
+                                                "icons.json",
+                                                "market_groups.json",
+                                                "masteries.json",
+                                                "meta.json",
+                                                "meta_groups.json",
+                                                "moons.json",
+                                                "mutaplasmids.json",
+                                                "npc_characters.json",
+                                                "npc_corporation_divisions.json",
+                                                "npc_corporations.json",
+                                                "npc_stations.json",
+                                                "planets.json",
+                                                "regions.json",
+                                                "schematics.json",
+                                                "skills.json",
+                                                "solar_systems.json",
+                                                "stargates.json",
+                                                "stars.json",
+                                                "station_operations.json",
+                                                "station_services.json",
+                                                "type_bonus.json",
+                                                "type_dogma.json",
+                                                "type_materials.json",
+                                                "types.json",
+                                                "units.json"
+                                            ]
+                            },
+                  "memberCount":  33
+              },
+    "upstream":  {
+                     "checkedAt":  "2026-11-10T13:50:09Z",
+                     "cached":  true,
+                     "ageSeconds":  98,
+                     "file":  {
+                                  "name":  "reference-data-latest.tar.xz",
+                                  "etag":  "d76190a03eeee54244fe432aba6501c4",
+                                  "size":  56743676,
+                                  "lastModified":  "2026-11-10T13:29:25Z"
+                              },
+                     "official":  {
+                                      "build":  3682781,
+                                      "releaseDate":  "2026-11-10T12:19:55Z"
+                                  },
+                     "mirror":  {
+                                    "build":  3682781,
+                                    "release":  "2026-11-10T12:19:55Z",
+                                    "source":  "local-etag-match"
+                                },
+                     "errors":  [
+
+                                ],
+                     "verdict":  "up-to-date",
+                     "buildGap":  0,
+                     "localBuild":  3682781,
+                     "officialBuild":  3682781,
+                     "mirrorBuild":  3682781,
+                     "notes":  [
+                                   "镜像包内 build 3682781（2026-11-10T12:19:55Z）",
+                                   "CCP 官方 build 3682781（2026-11-10T12:19:55Z）",
+                                   "本地已是官方 build 3682781"
+                               ]
+                 },
+    "verdict":  "up-to-date",
+    "verdictNotes":  [
+                         "镜像包内 build 3682781（2026-11-10T12:19:55Z）",
+                         "CCP 官方 build 3682781（2026-11-10T12:19:55Z）",
+                         "本地已是官方 build 3682781"
+                     ],
+    "buildGap":  0,
+    "audit":  {
+                  "job":  null,
+                  "lastReport":  null
+              },
+    "delta":  {
+                  "hasBaseline":  true,
+                  "baselineBuild":  3646012,
+                  "baselineSavedAt":  "2026-11-10T05:01:48.269Z",
+                  "currentBuild":  3682781,
+                  "same":  false,
+                  "tables":  null,
+                  "types":  {
+                                "from":  3646012,
+                                "to":  3682781,
+                                "added":  635,
+                                "removed":  0,
+                                "changed":  472,
+                                "before":  53291,
+                                "after":  53926,
+                                "reportId":  "types-diff-3646012-3682781-20261110T135140Z"
+                            }
+              },
+    "baseline":  {
+                     "build":  3646012,
+                     "savedAt":  "2026-11-10T05:01:48.269Z",
+                     "counts":  {
+                                    "market_groups.json":  2116,
+                                    "types.json":  53291,
+                                    "groups.json":  1611,
+                                    "categories.json":  48,
+                                    "blueprints.json":  5100,
+                                    "skills.json":  588,
+                                    "regions.json":  114,
+                                    "solar_systems.json":  8490,
+                                    "constellations.json":  1184,
+                                    "stargates.json":  13978,
+                                    "station_operations.json":  69,
+                                    "station_services.json":  27,
+                                    "npc_corporations.json":  283,
+                                    "npc_stations.json":  5210,
+                                    "schematics.json":  68,
+                                    "mutaplasmids.json":  441,
+                                    "dogma_attributes.json":  2871,
+                                    "dogma_effects.json":  3427,
+                                    "agent_types.json":  13,
+                                    "npc_corporation_divisions.json":  10,
+                                    "units.json":  60,
+                                    "icons.json":  4804,
+                                    "meta_groups.json":  13,
+                                    "type_materials.json":  0,
+                                    "type_bonus.json":  0,
+                                    "masteries.json":  0,
+                                    "type_dogma.json":  0,
+                                    "npc_characters.json":  11393,
+                                    "moons.json":  344457,
+                                    "planets.json":  68407,
+                                    "asteroid_belts.json":  40928,
+                                    "stars.json":  8089
+                                }
+                 },
+    "snapshots":  {
+                      "total":  2,
+                      "current":  {
+                                      "schemaVersion":  2,
+                                      "kind":  "types-snapshot",
+                                      "build":  3682781,
+                                      "release":  "2026-11-10T12:19:55Z",
+                                      "buildTime":  "2026-11-10T13:10:04Z",
+                                      "generatedAt":  "2026-11-10T13:51:00.471Z",
+                                      "file":  "snapshots/types-3682781.jsonl",
+                                      "records":  53926,
+                                      "published":  27537,
+                                      "publishedWithMarketGroup":  19879,
+                                      "bytes":  15293373,
+                                      "sha256":  "ec26d37122c9e73b5f7852c2c874f68939f90e2e18b07173276e53d2373e7bdf",
+                                      "fields":  [
+                                                     "type_id",
+                                                     "name",
+                                                     "name_en",
+                                                     "name_zh",
+                                                     "group_id",
+                                                     "category_id",
+                                                     "published",
+                                                     "market_group_id",
+                                                     "icon_id",
+                                                     "volume",
+                                                     "meta_group_id",
+                                                     "meta_level"
+                                                 ],
+                                      "catalogFields":  [
+                                                            "type_id",
+                                                            "name",
+                                                            "name_en",
+                                                            "name_zh",
+                                                            "group_id",
+                                                            "category_id",
+                                                            "published",
+                                                            "market_group_id",
+                                                            "icon_id",
+                                                            "volume",
+                                                            "meta_group_id",
+                                                            "meta_level",
+                                                            "market_path",
+                                                            "blueprint_product"
+                                                        ],
+                                      "artifacts":  {
+                                                        "types":  {
+                                                                      "file":  "snapshots/types-3682781.jsonl",
+                                                                      "records":  53926,
+                                                                      "bytes":  15293373,
+                                                                      "sha256":  "ec26d37122c9e73b5f7852c2c874f68939f90e2e18b07173276e53d2373e7bdf"
+                                                                  },
+                                                        "marketGroups":  {
+                                                                             "file":  "snapshots/market-groups-3682781.json",
+                                                                             "count":  2127,
+                                                                             "roots":  19,
+                                                                             "bytes":  263720
+                                                                         },
+                                                        "catalog":  {
+                                                                        "file":  "snapshots/catalog-3682781.jsonl",
+                                                                        "records":  20947,
+                                                                        "bytes":  7106816,
+                                                                        "sha256":  "faf6b05db05927c53ce99d5fcc4d07210026fa3a69bae329647b2d9d552f4c23"
+                                                                    }
+                                                    },
+                                      "blueprints":  5135
+                                  },
+                      "entries":  [
+                                      {
+                                          "schemaVersion":  2,
+                                          "kind":  "types-snapshot",
+                                          "build":  3682781,
+                                          "release":  "2026-11-10T12:19:55Z",
+                                          "buildTime":  "2026-11-10T13:10:04Z",
+                                          "generatedAt":  "2026-11-10T13:51:00.471Z",
+                                          "file":  "snapshots/types-3682781.jsonl",
+                                          "records":  53926,
+                                          "published":  27537,
+                                          "publishedWithMarketGroup":  19879,
+                                          "bytes":  15293373,
+                                          "sha256":  "ec26d37122c9e73b5f7852c2c874f68939f90e2e18b07173276e53d2373e7bdf",
+                                          "fields":  [
+                                                         "type_id",
+                                                         "name",
+                                                         "name_en",
+                                                         "name_zh",
+                                                         "group_id",
+                                                         "category_id",
+                                                         "published",
+                                                         "market_group_id",
+                                                         "icon_id",
+                                                         "volume",
+                                                         "meta_group_id",
+                                                         "meta_level"
+                                                     ],
+                                          "catalogFields":  [
+                                                                "type_id",
+                                                                "name",
+                                                                "name_en",
+                                                                "name_zh",
+                                                                "group_id",
+                                                                "category_id",
+                                                                "published",
+                                                                "market_group_id",
+                                                                "icon_id",
+                                                                "volume",
+                                                                "meta_group_id",
+                                                                "meta_level",
+                                                                "market_path",
+                                                                "blueprint_product"
+                                                            ],
+                                          "artifacts":  {
+                                                            "types":  {
+                                                                          "file":  "snapshots/types-3682781.jsonl",
+                                                                          "records":  53926,
+                                                                          "bytes":  15293373,
+                                                                          "sha256":  "ec26d37122c9e73b5f7852c2c874f68939f90e2e18b07173276e53d2373e7bdf"
+                                                                      },
+                                                            "marketGroups":  {
+                                                                                 "file":  "snapshots/market-groups-3682781.json",
+                                                                                 "count":  2127,
+                                                                                 "roots":  19,
+                                                                                 "bytes":  263720
+                                                                             },
+                                                            "catalog":  {
+                                                                            "file":  "snapshots/catalog-3682781.jsonl",
+                                                                            "records":  20947,
+                                                                            "bytes":  7106816,
+                                                                            "sha256":  "faf6b05db05927c53ce99d5fcc4d07210026fa3a69bae329647b2d9d552f4c23"
+                                                                        }
+                                                        },
+                                          "blueprints":  5135
+                                      },
+                                      {
+                                          "schemaVersion":  1,
+                                          "kind":  "types-snapshot",
+                                          "build":  3646012,
+                                          "release":  "2026-10-23T11:09:07Z",
+                                          "buildTime":  "2026-10-23T12:10:04Z",
+                                          "generatedAt":  "2026-11-10T05:09:33.589Z",
+                                          "file":  "snapshots/types-3646012.jsonl",
+                                          "records":  53291,
+                                          "published":  27310,
+                                          "publishedWithMarketGroup":  19722,
+                                          "bytes":  9157440,
+                                          "sha256":  "f36346394a2b67607982e81d0d71c396259af9eea35a246b0959fb973cee483c",
+                                          "fields":  [
+                                                         "type_id",
+                                                         "name",
+                                                         "name_zh",
+                                                         "group_id",
+                                                         "published",
+                                                         "market_group_id",
+                                                         "icon_id"
+                                                     ]
+                                      }
+                                  ]
+                  },
+    "reports":  {
+                    "total":  1,
+                    "recent":  [
+                                   {
+                                       "id":  "types-diff-3646012-3682781-20261110T135140Z",
+                                       "kind":  "types-diff",
+                                       "title":  "types 差异 3646012 → 3682781",
+                                       "source":  "self",
+                                       "createdAt":  "2026-11-10T13:51:40.814Z",
+                                       "build":  {
+                                                     "from":  3646012,
+                                                     "to":  3682781
+                                                 },
+                                       "summary":  {
+                                                       "added":  635,
+                                                       "removed":  0,
+                                                       "changed":  472,
+                                                       "before":  53291,
+                                                       "after":  53926
+                                                   }
+                                   }
+                               ]
+                },
+    "download":  null,
+    "projects":  [
+                     {
+                         "id":  "sample-project",
+                         "name":  "Sample Project",
+                         "root":  "C:\\path\\to\\sample-project",
+                         "rootExists":  true,
+                         "reference":  "2026-11-10T12:19:55.000Z",
+                         "artifacts":  [
+                                           {
+                                               "path":  "data/market_catalog.json.gz",
+                                               "exists":  true,
+                                               "mtime":  "2026-11-10T13:33:41.780Z",
+                                               "stale":  false
+                                           },
+                                           {
+                                               "path":  "data/blueprint_products.json",
+                                               "exists":  true,
+                                               "mtime":  "2026-11-03T05:31:06.431Z",
+                                               "stale":  true
+                                           },
+                                           {
+                                               "path":  "data/skills.json",
+                                               "exists":  true,
+                                               "mtime":  "2026-11-10T13:33:00.429Z",
+                                               "stale":  false
+                                           },
+                                           {
+                                               "path":  "data/pi_schematics.json",
+                                               "exists":  true,
+                                               "mtime":  "2026-11-10T13:33:19.775Z",
+                                               "stale":  false
+                                           },
+                                           {
+                                               "path":  "data/reactions.json",
+                                               "exists":  true,
+                                               "mtime":  "2026-11-10T13:33:27.209Z",
+                                               "stale":  false
+                                           },
+                                           {
+                                               "path":  "data/star_map.json.gz",
+                                               "exists":  true,
+                                               "mtime":  "2026-11-10T13:34:03.388Z",
+                                               "stale":  false
+                                           },
+                                           {
+                                               "path":  "data/station_services.json.gz",
+                                               "exists":  true,
+                                               "mtime":  "2026-11-10T13:33:54.525Z",
+                                               "stale":  false
+                                           },
+                                           {
+                                               "path":  "data/npc_corporations.json",
+                                               "exists":  true,
+                                               "mtime":  "2026-11-10T13:34:29.335Z",
+                                               "stale":  false
+                                           }
+                                       ],
+                         "external":  {
+                                          "path":  "C:\\path\\to\\sample-project\\reference\\sde",
+                                          "exists":  true,
+                                          "build":  3682781,
+                                          "release":  "2026-11-10T12:19:55Z",
+                                          "etag":  "d76190a03eeee54244fe432aba6501c4",
+                                          "differs":  false
+                                      },
+                         "staleCount":  1,
+                         "missingCount":  0
+                     },
+                     {
+                         "id":  "sample-bot",
+                         "name":  "Sample Bot",
+                         "root":  "C:\\path\\to\\sample-bot",
+                         "rootExists":  true,
+                         "reference":  "2026-11-10T12:19:55.000Z",
+                         "artifacts":  [
+                                           {
+                                               "path":  "_temp/sde/npc_stations.json",
+                                               "exists":  true,
+                                               "mtime":  "2026-10-23T12:16:20.000Z",
+                                               "stale":  true
+                                           },
+                                           {
+                                               "path":  "_temp/sde/station_operations.json",
+                                               "exists":  true,
+                                               "mtime":  "2026-10-23T12:16:20.000Z",
+                                               "stale":  true
+                                           },
+                                           {
+                                               "path":  "_temp/sde/station_services.json",
+                                               "exists":  true,
+                                               "mtime":  "2026-10-23T12:16:20.000Z",
+                                               "stale":  true
+                                           }
+                                       ],
+                         "external":  {
+                                          "path":  "C:\\path\\to\\sample-bot\\reference\\sde",
+                                          "exists":  false,
+                                          "build":  null,
+                                          "release":  null,
+                                          "etag":  null,
+                                          "differs":  false
+                                      },
+                         "staleCount":  3,
+                         "missingCount":  0
+                     }
+                 ],
+    "cache":  {
+                  "dir":  "C:\\path\\to\\dsh-EVE-SDE-Updater\\state\\cache",
+                  "entries":  [
+                                  {
+                                      "key":  "993dc9daadd5bf63",
+                                      "build":  3682781,
+                                      "extractedAt":  "2026-11-10T13:50:13.711Z",
+                                      "members":  33,
+                                      "bytes":  709384707
+                                  },
+                                  {
+                                      "key":  "f17cc8d06d60d540",
+                                      "build":  3646012,
+                                      "extractedAt":  "2026-11-10T05:05:04.758Z",
+                                      "members":  33,
+                                      "bytes":  705929872
+                                  }
+                              ],
+                  "totalBytes":  1415314579
+              },
+    "stateDir":  "C:\\path\\to\\dsh-EVE-SDE-Updater\\state"
+}

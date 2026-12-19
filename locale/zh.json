@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "EVE SDE 更新校对",
+    "description": "对照 EVE Ref 与 CCP 官方 build 检查本地 SDE 快照，校验压缩包完整性与表间引用，并收存外部校对结果。"
+  }
+}
